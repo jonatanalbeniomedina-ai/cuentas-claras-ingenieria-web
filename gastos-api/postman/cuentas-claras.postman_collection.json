@@ -2,7 +2,7 @@
   "info": {
     "name": "Cuentas Claras - pruebas de la API",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "description": "Ejecutar con el Collection Runner contra http://localhost:8080 o la URL desplegada. Crea una cuenta de prueba nueva en cada corrida."
+    "description": "Ejecutar con el Collection Runner contra http://localhost:8080 (la API en local). Crea una cuenta de prueba nueva en cada corrida."
   },
   "variable": [
     {
