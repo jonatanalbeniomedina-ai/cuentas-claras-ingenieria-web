@@ -76,7 +76,7 @@
       }
     },
     {
-      "name": "2. Inicio de sesión",
+      "name": "2. Inicio de sesión con clave incorrecta (debe rechazar)",
       "event": [
         {
           "listen": "test",
@@ -110,7 +110,7 @@
         },
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"clave-de-prueba-123\"\n}"
+          "raw": "{\n  \"email\": \"{{email}}\",\n  \"password\": \"clave-incorrecta-999\"\n}"
         }
       }
     },

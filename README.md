@@ -47,7 +47,7 @@ npm start
 
 Abre http://localhost:4200, crea una cuenta y empieza a registrar movimientos. Las migraciones de Flyway crean las tablas al arrancar la API por primera vez, y cada usuario nuevo recibe sus categorías iniciales al registrarse.
 
-Para comprobar que la API está viva: http://localhost:8080/actuator/health debe responder `{"status":"UP"}`.
+Para comprobar que la API está viva: http://localhost:8080/actuator/health debe responder con `"status":"UP"`.
 
 ### Configuración
 
