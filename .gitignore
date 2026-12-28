@@ -1,0 +1,16 @@
+target/
+node_modules/
+dist/
+.angular/
+*.log
+.env
+
+# Marcador de area y documento del ACA (se entregan por CDigital, no en el repositorio)
+.contexto-u
+documento/
+
+# IDE y sistema
+.idea/
+.vscode/
+*.iml
+Thumbs.db

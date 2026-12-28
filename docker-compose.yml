@@ -1,0 +1,16 @@
+# Base de datos local para desarrollo de Cuentas Claras (usuario y clave de ejemplo, solo para local).
+# Usa el puerto 5433 para no chocar con un PostgreSQL ya instalado en el 5432.
+services:
+  db:
+    image: postgres:17
+    container_name: gastos-db
+    environment:
+      POSTGRES_DB: gastos
+      POSTGRES_USER: gastos
+      POSTGRES_PASSWORD: gastos
+    ports:
+      - "5433:5432"
+    volumes:
+      - gastos-data:/var/lib/postgresql/data
+volumes:
+  gastos-data:
